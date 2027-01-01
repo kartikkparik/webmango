@@ -1,21 +1,64 @@
 {
   "lessons": [
     "VIEWS: The niche military tech topic got almost zero traction; pivot to broader, trending subjects (e.g., viral challenges, life hacks) to boost views.",
-    "VIEWS: Add an eye‑catching hook and clear thumbnail within the first 2‑3 seconds; low engagement suggests viewers dropped off immediately."
+    "VIEWS: Add an eye‑catching hook and clear thumbnail within the first 2‑3 seconds; low engagement suggests viewers dropped off immediately.",
+    "VIEWS: Start with a striking visual hook in the first 3 seconds; the airmail and space videos got the most views/likes when they showed vivid footage early on.",
+    "VIEWS: Craft curiosity‑driven, short titles and add clear subtitles; this boosts watch‑time and engagement for niche history clips that currently under‑perform."
   ],
   "analyzed_ids": [
-    "jOSte-R4ovk"
+    "jOSte-R4ovk",
+    "TQIveyKPY2s",
+    "tgRnwmLVwAk",
+    "Tju26au03TQ",
+    "97fD2IOhgQY",
+    "HsgPqiMnhoQ"
   ],
-  "last_analyzed_day": "2026-12-25",
+  "last_analyzed_day": "2027-01-01",
   "views_snapshot": [
     {
-      "title": "India's 100% Indigenised AK-203 Rifle",
-      "published": "2026-12-15",
-      "youtube_views": 3,
+      "title": "India's First Airmail Flight in 1911",
+      "published": "2026-12-16",
+      "youtube_views": 6,
+      "youtube_likes": 0,
+      "instagram_views": null,
+      "instagram_likes": 1,
+      "total_views": 6
+    },
+    {
+      "title": "When India From Space Looked Better Than The World",
+      "published": "2026-12-17",
+      "youtube_views": 2,
+      "youtube_likes": 0,
+      "instagram_views": null,
+      "instagram_likes": 4,
+      "total_views": 2
+    },
+    {
+      "title": "The 38‑Minute War: History’s Quickest Conflict",
+      "published": "2026-12-18",
+      "youtube_views": 0,
+      "youtube_likes": 0,
+      "instagram_views": null,
+      "instagram_likes": 1,
+      "total_views": 0
+    },
+    {
+      "title": "How UPI moves money in seconds",
+      "published": "2026-12-19",
+      "youtube_views": 1,
       "youtube_likes": 0,
       "instagram_views": null,
       "instagram_likes": 2,
-      "total_views": 3
+      "total_views": 1
+    },
+    {
+      "title": "Japanese Soldier Fought Until 1974",
+      "published": "2026-12-20",
+      "youtube_views": 2,
+      "youtube_likes": 0,
+      "instagram_views": null,
+      "instagram_likes": 0,
+      "total_views": 2
     }
   ]
 }
